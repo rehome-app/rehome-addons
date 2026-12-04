@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.5
+- Home Modular and Home Modular Plus now bend the wallpaper around clear widget edges on supported browsers. Classic Modular gets subtle glass panels.
+- Flat mode and older browsers keep the previous rendering. Update the add-on or standalone container and reload each display.
+
 ## 0.6.4
 - Home Camera now has a Cameras tab in Customize. Tap a camera to hide it or show it again; choices stay saved for that face on this display.
 - Family Board Customize scrolls correctly on touch screens.
