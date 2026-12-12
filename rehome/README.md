@@ -4,9 +4,12 @@ Turn an old iPad into a wall display for your home: the clock, weather, lights, 
 tiles that read from across the room. It runs in Safari, so iPads that can't update anymore keep working, all the way
 back to the first iPad.
 
+[Check your iPad model](https://userehome.com/?utm_source=ha_store&utm_medium=referral&utm_campaign=ipad_setup#rh-ipad-match) · [Try the free sample home](https://userehome.com/pages/setup?utm_source=ha_store&utm_medium=referral&utm_campaign=ipad_setup#web)
+
 ## Install
 
-Rehome runs inside your Home Assistant. You install it once from your phone or computer, then open it on the iPad.
+These steps are for a 64-bit Home Assistant installation with an App Store under **Settings → Apps**.
+If you run Home Assistant Container or Core, use the [Docker guide](https://github.com/rehome-app/rehome-addons/blob/main/standalone/README.md).
 
 **1. Add it to Home Assistant** (phone or computer)
 
@@ -16,22 +19,22 @@ Press the button, then **Add**. Or in Home Assistant open **Settings → Apps (c
 paste `https://github.com/rehome-app/rehome-addons`.
 
 Then find **Rehome** in the App Store, press **Install**, then **Start**, and turn on **Show in sidebar**.
-It opens with a sample home.
 
-**2. Add your key**
+**2. Try the sample home**
 
-In the app's **Configuration** tab, paste your license key into `license_key`, press **Save**, then **Restart**.
-Your own home replaces the sample home.
+Open Home Assistant in Safari and choose **Rehome** in the sidebar. Try the lights and scenes for free without a key.
+If Home Assistant won’t open on an older iPad, open Rehome from the sidebar on a newer device instead.
+Choose **Settings → Home Screen & Other iPads → Make a Setup Sheet** and [follow the steps on the iPad](https://userehome.com/pages/setup#older-ipad).
 
-**3. Open it on the iPad**
+**3. Connect your home**
 
-On the iPad, open Home Assistant in Safari, sign in, and tap **Rehome** in the sidebar.
-
-You need Home Assistant OS or a Supervised install (the kind with an Apps page in Settings, called Add-ons before 2026.2), on a 64-bit machine.
+One [Rehome for Web license](https://userehome.com/products/rehome-for-web?utm_source=ha_store&utm_medium=referral&utm_campaign=ipad_setup) covers the household. If you already have a key, use the one in your email.
+Open **Rehome** from the Home Assistant sidebar, swipe up and choose **Settings → Rehome License**.
+Paste the key and tap **Save Key**. You only need to do this once per installation, even if you use several displays.
 
 ## License
 
 Rehome is paid software. One key covers one household, with up to 3 Home Assistant installs and any number of screens.
-Without a key it runs as a demo with a sample home. See [LICENSE](LICENSE).
+Without a key it runs as a demo with a sample home. See [LICENSE](https://github.com/rehome-app/rehome-addons/blob/main/LICENSE).
 
 Rehome is an independent product. It is not made by, affiliated with or endorsed by Apple, Home Assistant or Nabu Casa.

@@ -1,6 +1,6 @@
 # Rehome
 
-**Old iPad. New purpose.** Give an old iPad a new role at home.
+[Check your iPad model](https://userehome.com/?utm_source=ha_docs&utm_medium=referral&utm_campaign=ipad_setup#rh-ipad-match) · [Try the free sample home](https://userehome.com/pages/setup?utm_source=ha_docs&utm_medium=referral&utm_campaign=ipad_setup#web)
 
 Rehome turns an iPad into a wall display for your home: the clock, the thermostat, your lights, locks, shades, scenes and the
 weather, on glass tiles over a satin wallpaper. The Rehome app needs iPadOS 26. **This version runs in Safari**, so iPads that
@@ -26,7 +26,7 @@ It is a Home Assistant add-on. You install it in your own Home Assistant, and th
 Nothing about your home goes to the internet. The only outside connection is the weekly license check (see Privacy).
 
 
-**Settings → Apps shows no App Store** (Home Assistant Container or Core, for example on a Raspberry Pi)? Run Rehome's own server beside it, as described in docs/STANDALONE.md in Rehome's files.
+**Settings → Apps shows no App Store** (Home Assistant Container or Core, for example on a Raspberry Pi)? Run Rehome beside it with the [Docker guide](https://github.com/rehome-app/rehome-addons/blob/main/standalone/README.md).
 
 ## What you need
 - Home Assistant OS or Supervised (the kind where **Settings → Apps** opens an App Store, called **Add-ons** on older Home Assistant), on a
@@ -38,8 +38,13 @@ Nothing about your home goes to the internet. The only outside connection is the
    `https://github.com/rehome-app/rehome-addons`
 2. Find **Rehome** in the store, open it and press **Install**.
 3. Turn on **Show in sidebar** (so Rehome has its own entry in Home Assistant's menu), then press **Start**.
-4. Add your key, either way: in Rehome, swipe up, tap **Settings → Rehome License**, paste the key from your purchase email and
-   tap **Save Key**; or open **Settings → Apps → Rehome → Configuration** (Add-ons on older Home Assistant), paste it into **License key**, **Save**, then **Restart**.
+4. In the Home Assistant sidebar, choose **Rehome** to try the sample home for free. No key is required.
+5. To connect your home, use your emailed key or get a [Rehome for Web license](https://userehome.com/products/rehome-for-web?utm_source=ha_docs&utm_medium=referral&utm_campaign=ipad_setup).
+   Open Rehome from the Home Assistant sidebar, swipe up, tap **Settings → Rehome License**, paste your key and tap **Save Key**.
+   A display paired from a Setup Sheet cannot save the key.
+
+If you manage the license in Home Assistant’s **Settings → Apps → Rehome → Configuration**, enter it under **License key** there instead.
+Choose **Save**, then **Restart**.
 
 Without a key, or until the key has been checked once (this needs an internet connection), Rehome shows its sample home with
 one quiet line at the bottom saying why. Once the key is good it switches to your home by itself within a minute.
@@ -64,14 +69,14 @@ German, Dutch and French default to 24-hour time. A saved **24-Hour Time** choic
 **The simple way (through Home Assistant).** On the iPad, open Home Assistant in Safari, sign in, and choose **Rehome** in the
 sidebar. Home Assistant checks who you are, and Rehome never sees your password or any key.
 
-**Full screen on this iPad (newer iPads).** In Rehome inside Home Assistant, swipe up, tap **Settings → Use on Another iPad →
+**Full screen on this iPad (newer iPads).** In Rehome inside Home Assistant, swipe up, tap **Settings → Home Screen & Other iPads →
 Put Rehome on This iPad's Home Screen**, then **Open Rehome Full Screen**. In Safari tap **Share → Add to Home Screen**, then
 open Rehome from its new icon. It sets itself up.
 
 **Old iPads (direct access, port 8099).** Rehome also opens straight from the add-on, without Home Assistant's pages.
 1. Get a code, either way:
    - the add-on's **Log** tab shows one on its first start ("To set up an iPad: … type 1234 5678"), or
-   - on a phone or computer with Rehome open, go to **Settings → Use on Another iPad → Make a Setup Sheet**. Print it, or keep
+   - on a phone or computer with Rehome open, go to **Settings → Home Screen & Other iPads → Make a Setup Sheet**. Print it, or keep
      it on screen. The code works once, for 7 days.
 2. On the old iPad, open Safari and type the address from the sheet, for example `http://homeassistant.local:8099`. If the
    `.local` name doesn't open, use the number address shown in Home Assistant under Settings → System → Network.
